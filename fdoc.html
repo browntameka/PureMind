@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mental Health Awareness</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f0f8ff;
+            text-align: center;
+        }
+
+        header {
+            background: #4CAF50;
+            color: white;
+            padding: 20px;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        .slideshow-container {
+            position: relative;
+            max-width: 900px;
+            margin: 30px auto;
+            overflow: hidden;
+            border-radius: 10px;
+        }
+
+        .slide {
+            display: none;
+        }
+
+        .slide img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+        }
+
+        .fade {
+            animation: fadeEffect 1.5s;
+        }
+
+        @keyframes fadeEffect {
+            from {opacity: 0.4;}
+            to {opacity: 1;}
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>PureMind</h1>
+    <p>Mental Health Awareness</p>
+</header>
+
+<div class="slideshow-container">
+
+    <div class="slide fade">
+        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773" alt="Relaxation">
+    </div>
+
+    <div class="slide fade">
+        <img src="https://images.unsplash.com/photo-1493836512294-502baa1986e2" alt="Meditation">
+    </div>
+
+    <div class="slide fade">
+        <img src="https://images.unsplash.com/photo-1516302752625-fcc3c50ae61f" alt="Support">
+    </div>
+
+    <div class="slide fade">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Nature Calm">
+    </div>
+
+</div>
+
+
+
+<footer>
+    <p>© 2026 PureMind</p>
+</footer>
+
+<script>
+    let slideIndex = 0;
+    showSlides();
+
+    function showSlides() {
+        let slides = document.getElementsByClassName("slide");
+        
+        for (let i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+        }
+
+        slideIndex++;
+        if (slideIndex > slides.length) { slideIndex = 1; }
+
+        slides[slideIndex - 1].style.display = "block";
+
+        setTimeout(showSlides, 3000); // Change image every 3 seconds
+    }
+</script>
+
+</body>
+</html>
